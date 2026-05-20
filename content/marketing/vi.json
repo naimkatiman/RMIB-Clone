@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "_owner": "marketing-team",
+    "_review_required": true,
+    "_notes": "Partial hand translation for demo. Run `npm run translate:marketing` to fill or refresh untranslated strings, then have a native reviewer sign off."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "accounts": "Tài khoản",
+    "platforms": "Nền tảng",
+    "partners": "Đối tác",
+    "open_account": "Mở tài khoản",
+    "menu": "Mở menu"
+  },
+  "hero": {
+    "eyebrow": "Sàn môi giới đa tài sản được cấp phép",
+    "title": "Giao dịch các thị trường toàn cầu với chất lượng khớp lệnh tổ chức.",
+    "subtitle": "Forex, chỉ số, kim loại, năng lượng và CFD tiền điện tử trên những nền tảng quen thuộc — với spread thấp, khớp lệnh nhanh và chương trình đối tác hấp dẫn.",
+    "cta_primary": "Mở tài khoản thật",
+    "cta_secondary": "Dùng thử demo",
+    "preview_label": "Bản xem trước · chỉ mang tính minh hoạ",
+    "preview_disclaimer": "Số liệu mang tính tham khảo. Hiệu suất trong quá khứ không đảm bảo kết quả tương lai.",
+    "stat_spread": "Spread từ",
+    "stat_leverage": "Đòn bẩy tối đa",
+    "stat_execution": "Tốc độ khớp"
+  },
+  "trust": {
+    "clients": { "value": "1.200.000+", "label": "Nhà giao dịch đang hoạt động" },
+    "countries": { "value": "150+", "label": "Quốc gia phục vụ" },
+    "volume": { "value": "2,4 tỷ USD", "label": "Khối lượng hàng ngày" },
+    "awards": { "value": "30+", "label": "Giải thưởng ngành" }
+  },
+  "accounts": {
+    "heading": "Loại tài khoản phù hợp với cách bạn giao dịch",
+    "subheading": "Ba hồ sơ tài khoản cho từng chiến lược. Đổi loại bất kỳ lúc nào trong khu vực khách hàng.",
+    "popular": "Phổ biến nhất",
+    "min_deposit_label": "nạp tối thiểu",
+    "cta": "Mở tài khoản này",
+    "standard": {
+      "name": "Standard",
+      "tagline": "Định giá trọn gói, không phí hoa hồng. Phù hợp cho người mới.",
+      "min_deposit": "$10",
+      "features": {
+        "1": "Spread từ 1.0 pip, miễn hoa hồng",
+        "2": "Đòn bẩy lên đến 1:500",
+        "3": "Khớp lệnh thị trường tức thì",
+        "4": "Bảo vệ số dư âm"
+      }
+    },
+    "pro": {
+      "name": "Pro",
+      "tagline": "Spread thô với phí hoa hồng cố định. Dành cho nhà giao dịch chủ động.",
+      "min_deposit": "$500",
+      "features": {
+        "1": "Spread từ 0.2 pip, $3.5 mỗi chiều",
+        "2": "Đòn bẩy lên đến 1:500",
+        "3": "Khớp lệnh nhanh hơn, ít requote",
+        "4": "Hỗ trợ khách hàng ưu tiên"
+      }
+    },
+    "ecn": {
+      "name": "ECN",
+      "tagline": "Truy cập thị trường trực tiếp với thanh khoản sâu. Phù hợp scalper và EA.",
+      "min_deposit": "$2.500",
+      "features": {
+        "1": "Spread từ 0.0 pip, $2.5 mỗi chiều",
+        "2": "Khớp lệnh ECN thực, không dealing desk",
+        "3": "Có FIX API và lưu trữ VPS",
+        "4": "Quản lý quan hệ riêng"
+      }
+    }
+  },
+  "platforms": {
+    "heading": "Giao dịch ở bất kỳ đâu",
+    "subheading": "Cùng một tài khoản hoạt động trên máy tính, web, di động và API — đồng bộ watchlist, cảnh báo và lịch sử.",
+    "desktop": {
+      "name": "Máy tính",
+      "description": "MT4 và MT5 cho Windows và macOS với bộ công cụ tuỳ chỉnh được cài sẵn."
+    },
+    "web": {
+      "name": "Web terminal",
+      "description": "Đầy đủ biểu đồ và quản lý lệnh trong trình duyệt — không cần cài đặt."
+    },
+    "mobile": {
+      "name": "Ứng dụng di động",
+      "description": "Ứng dụng iOS và Android gốc với đăng nhập sinh trắc học và cảnh báo giá."
+    },
+    "api": {
+      "name": "Truy cập API",
+      "description": "Endpoint FIX 4.4 và REST cho luồng giao dịch thuật toán và tổ chức."
+    }
+  },
+  "cta": {
+    "heading": "Mở tài khoản trong vài phút",
+    "subheading": "Xác minh nhanh chóng. Nạp tiền tức thì với hầu hết phương thức. Lần nạp đầu tiên mở khoá bonus chào mừng.",
+    "primary": "Mở tài khoản thật",
+    "secondary": "Liên hệ bộ phận bán hàng"
+  },
+  "footer": {
+    "tagline": "Sàn môi giới demo. Thay bằng thương hiệu và thông tin giấy phép của bạn trước khi đi vào hoạt động.",
+    "col_products": "Sản phẩm",
+    "col_company": "Công ty",
+    "col_legal": "Pháp lý",
+    "about": "Về chúng tôi",
+    "contact": "Liên hệ",
+    "careers": "Tuyển dụng",
+    "risk_disclosure": "Công bố rủi ro",
+    "terms": "Điều khoản kinh doanh",
+    "privacy": "Chính sách quyền riêng tư",
+    "rights": "Mọi quyền được bảo lưu.",
+    "disclaimer_short": "Giao dịch phái sinh có mức độ rủi ro cao và không phù hợp với mọi nhà đầu tư."
+  }
+}

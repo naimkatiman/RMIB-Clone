@@ -1,0 +1,16 @@
+# Railway build + deploy config. https://docs.railway.com/reference/config-as-code
+# Railway auto-detects the Dockerfile if this file is absent — pinning it explicitly
+# documents intent and prevents surprise behaviour when Railway changes detection rules.
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Next standalone server reads $PORT at runtime; Railway injects PORT per service.
+startCommand = "node server.js"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+numReplicas = 1

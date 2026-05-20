@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "_source_language": true,
+    "_owner": "compliance-team",
+    "_review_required": false,
+    "_notes": "Placeholder regulatory text written from scratch for a demo. Replace with copy approved by your real compliance and legal teams before any external use. Never publish auto-translated compliance content without human review.",
+    "_last_human_reviewed": "2026-05-20",
+    "_reviewed_by": "placeholder@example.com"
+  },
+  "regulatory_bar": {
+    "label": "Risk warning",
+    "summary": "CFDs and leveraged products carry a high risk of loss. Read the full disclosure before trading.",
+    "link_text": "Full risk disclosure"
+  },
+  "risk_disclosure": {
+    "page_title": "Risk disclosure",
+    "meta_description": "Information about the risks associated with leveraged derivative trading on our platform.",
+    "intro": "This page summarises the principal risks of trading derivative and leveraged products. It is not exhaustive. You should read this notice carefully and seek independent advice if you are unsure whether these products are appropriate for you.",
+    "footer_heading": "Risk disclosure",
+    "footer_body": "Trading CFDs, forex and other leveraged products is high risk and may not be suitable for every investor. Losses can exceed deposits. Please ensure you fully understand the risks involved and seek independent advice if necessary.",
+    "entity_disclosure": "This website is operated by a placeholder entity for demonstration purposes. Before going live, replace this text with the legal name, registration number, registered address, and supervisory authority of each licensed entity in your group, along with the territories each entity is authorised to serve.",
+    "sections": {
+      "general": {
+        "heading": "General risk",
+        "body": "Trading financial instruments involves the risk of loss as well as the possibility of profit. Market values can move sharply against you, and you may lose all of your invested capital. You should only trade with money you can afford to lose."
+      },
+      "leverage": {
+        "heading": "Leverage risk",
+        "body": "Leveraged products allow you to control a position larger than the amount you deposit. While this can magnify gains, it equally magnifies losses. Small adverse movements in the underlying price can result in losses several times larger than your initial margin, and may trigger automatic close-out of positions."
+      },
+      "market": {
+        "heading": "Market and liquidity risk",
+        "body": "Markets can become illiquid during scheduled news events, around session opens and closes, on holidays, and in periods of unusual volatility. Spreads can widen significantly, execution can be delayed, and stop orders may be filled at materially different prices than requested. Slippage is a normal feature of fast or thin markets."
+      },
+      "suitability": {
+        "heading": "Suitability",
+        "body": "Derivative and leveraged products are not suitable for every investor. You should assess your investment objectives, financial situation, level of experience, and risk appetite before opening an account. If anything in this disclosure is unclear, please consult an independent financial adviser."
+      },
+      "regional": {
+        "heading": "Regional restrictions",
+        "body": "Our services are not directed at residents of jurisdictions where the use, offer or solicitation of these products would be contrary to local law. Acceptance of clients, available products, leverage limits, and protections such as negative balance protection differ between licensed entities. Confirm the entity you are onboarding with and review its specific terms before depositing funds."
+      }
+    }
+  }
+}

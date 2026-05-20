@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "_owner": "compliance-team",
+    "_review_required": true,
+    "_notes": "ฉบับร่างสำหรับเดโม่เท่านั้น ห้ามเผยแพร่เนื้อหาด้านกำกับดูแลที่แปลด้วยเครื่องโดยไม่มีการตรวจสอบโดยมนุษย์ บทยาวด้านล่างยังเป็นภาษาอังกฤษและต้องได้รับการแปลอย่างเป็นทางการจากทีมกฎหมาย/กำกับดูแล",
+    "_last_human_reviewed": null,
+    "_reviewed_by": null
+  },
+  "regulatory_bar": {
+    "label": "คำเตือนความเสี่ยง",
+    "summary": "CFD และผลิตภัณฑ์เลเวอเรจมีความเสี่ยงในการขาดทุนสูง โปรดอ่านการเปิดเผยฉบับเต็มก่อนทำการเทรด",
+    "link_text": "การเปิดเผยความเสี่ยงฉบับเต็ม"
+  },
+  "risk_disclosure": {
+    "page_title": "การเปิดเผยความเสี่ยง",
+    "meta_description": "ข้อมูลเกี่ยวกับความเสี่ยงที่เกี่ยวข้องกับการเทรดผลิตภัณฑ์อนุพันธ์และเลเวอเรจบนแพลตฟอร์มของเรา",
+    "intro": "หน้านี้สรุปความเสี่ยงหลักของการเทรดผลิตภัณฑ์อนุพันธ์และเลเวอเรจ ไม่ใช่รายการที่ครอบคลุมทั้งหมด คุณควรอ่านประกาศนี้อย่างละเอียดและขอคำแนะนำอิสระหากไม่แน่ใจว่าผลิตภัณฑ์เหล่านี้เหมาะกับคุณหรือไม่",
+    "footer_heading": "การเปิดเผยความเสี่ยง",
+    "footer_body": "การเทรด CFD ฟอเร็กซ์ และผลิตภัณฑ์เลเวอเรจอื่นๆ มีความเสี่ยงสูงและอาจไม่เหมาะกับนักลงทุนทุกคน การขาดทุนอาจเกินจำนวนเงินที่ฝาก โปรดทำความเข้าใจความเสี่ยงให้ครบถ้วนและขอคำแนะนำอิสระเมื่อจำเป็น",
+    "entity_disclosure": "[ต้องตรวจสอบ] เว็บไซต์นี้ดำเนินการโดยนิติบุคคลตัวอย่างเพื่อวัตถุประสงค์ในการสาธิต ก่อนเปิดให้บริการจริง ให้แทนที่ข้อความนี้ด้วยชื่อทางกฎหมาย หมายเลขจดทะเบียน ที่อยู่จดทะเบียน และหน่วยงานกำกับดูแลของแต่ละนิติบุคคลที่ได้รับอนุญาตในกลุ่มของคุณ พร้อมระบุเขตอำนาจที่นิติบุคคลนั้นได้รับอนุญาตให้บริการ",
+    "sections": {
+      "general": {
+        "heading": "ความเสี่ยงทั่วไป",
+        "body": "[รอการแปลอย่างเป็นทางการโดยทีมกฎหมาย] Trading financial instruments involves the risk of loss as well as the possibility of profit. Market values can move sharply against you, and you may lose all of your invested capital. You should only trade with money you can afford to lose."
+      },
+      "leverage": {
+        "heading": "ความเสี่ยงจากเลเวอเรจ",
+        "body": "[รอการแปลอย่างเป็นทางการโดยทีมกฎหมาย] Leveraged products allow you to control a position larger than the amount you deposit. While this can magnify gains, it equally magnifies losses. Small adverse movements in the underlying price can result in losses several times larger than your initial margin, and may trigger automatic close-out of positions."
+      },
+      "market": {
+        "heading": "ความเสี่ยงด้านตลาดและสภาพคล่อง",
+        "body": "[รอการแปลอย่างเป็นทางการโดยทีมกฎหมาย] Markets can become illiquid during scheduled news events, around session opens and closes, on holidays, and in periods of unusual volatility. Spreads can widen significantly, execution can be delayed, and stop orders may be filled at materially different prices than requested. Slippage is a normal feature of fast or thin markets."
+      },
+      "suitability": {
+        "heading": "ความเหมาะสม",
+        "body": "[รอการแปลอย่างเป็นทางการโดยทีมกฎหมาย] Derivative and leveraged products are not suitable for every investor. You should assess your investment objectives, financial situation, level of experience, and risk appetite before opening an account. If anything in this disclosure is unclear, please consult an independent financial adviser."
+      },
+      "regional": {
+        "heading": "ข้อจำกัดตามภูมิภาค",
+        "body": "[รอการแปลอย่างเป็นทางการโดยทีมกฎหมาย] Our services are not directed at residents of jurisdictions where the use, offer or solicitation of these products would be contrary to local law. Acceptance of clients, available products, leverage limits, and protections such as negative balance protection differ between licensed entities. Confirm the entity you are onboarding with and review its specific terms before depositing funds."
+      }
+    }
+  }
+}

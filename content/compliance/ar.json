@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "_owner": "compliance-team",
+    "_review_required": true,
+    "_direction": "rtl",
+    "_notes": "مسودة للعرض التجريبي فقط. لا تنشر أي محتوى تنظيمي تمت ترجمته آلياً دون مراجعة بشرية. الأقسام الطويلة أدناه لا تزال بالإنجليزية وتنتظر ترجمة رسمية من فريق الامتثال أو القانوني.",
+    "_last_human_reviewed": null,
+    "_reviewed_by": null
+  },
+  "regulatory_bar": {
+    "label": "تحذير من المخاطر",
+    "summary": "عقود الفروقات والمنتجات ذات الرافعة المالية تنطوي على مخاطر خسارة عالية. اقرأ الإفصاح الكامل قبل التداول.",
+    "link_text": "الإفصاح الكامل عن المخاطر"
+  },
+  "risk_disclosure": {
+    "page_title": "الإفصاح عن المخاطر",
+    "meta_description": "معلومات حول المخاطر المرتبطة بتداول المشتقات والمنتجات ذات الرافعة المالية على منصتنا.",
+    "intro": "تلخص هذه الصفحة المخاطر الرئيسية لتداول المنتجات المشتقة وذات الرافعة المالية. وهي ليست قائمة شاملة. اقرأ هذا الإشعار بعناية واطلب استشارة مستقلة إذا لم تكن متأكداً من ملاءمة هذه المنتجات لك.",
+    "footer_heading": "الإفصاح عن المخاطر",
+    "footer_body": "تداول عقود الفروقات والفوركس والمنتجات الأخرى ذات الرافعة المالية ينطوي على مخاطر عالية وقد لا يناسب جميع المستثمرين. قد تتجاوز الخسائر مبلغ الإيداع. تأكد من فهم المخاطر بالكامل واطلب استشارة مستقلة عند الحاجة.",
+    "entity_disclosure": "[يحتاج إلى مراجعة] يتم تشغيل هذا الموقع من قبل كيان تجريبي لأغراض العرض. قبل التشغيل الفعلي، استبدل هذا النص بالاسم القانوني ورقم التسجيل والعنوان المسجل وهيئة الرقابة لكل كيان مرخص في مجموعتك، مع المناطق التي يحق لكل كيان خدمتها.",
+    "sections": {
+      "general": {
+        "heading": "المخاطر العامة",
+        "body": "[ينتظر الترجمة الرسمية من الفريق القانوني] Trading financial instruments involves the risk of loss as well as the possibility of profit. Market values can move sharply against you, and you may lose all of your invested capital. You should only trade with money you can afford to lose."
+      },
+      "leverage": {
+        "heading": "مخاطر الرافعة المالية",
+        "body": "[ينتظر الترجمة الرسمية من الفريق القانوني] Leveraged products allow you to control a position larger than the amount you deposit. While this can magnify gains, it equally magnifies losses. Small adverse movements in the underlying price can result in losses several times larger than your initial margin, and may trigger automatic close-out of positions."
+      },
+      "market": {
+        "heading": "مخاطر السوق والسيولة",
+        "body": "[ينتظر الترجمة الرسمية من الفريق القانوني] Markets can become illiquid during scheduled news events, around session opens and closes, on holidays, and in periods of unusual volatility. Spreads can widen significantly, execution can be delayed, and stop orders may be filled at materially different prices than requested. Slippage is a normal feature of fast or thin markets."
+      },
+      "suitability": {
+        "heading": "الملاءمة",
+        "body": "[ينتظر الترجمة الرسمية من الفريق القانوني] Derivative and leveraged products are not suitable for every investor. You should assess your investment objectives, financial situation, level of experience, and risk appetite before opening an account. If anything in this disclosure is unclear, please consult an independent financial adviser."
+      },
+      "regional": {
+        "heading": "القيود الإقليمية",
+        "body": "[ينتظر الترجمة الرسمية من الفريق القانوني] Our services are not directed at residents of jurisdictions where the use, offer or solicitation of these products would be contrary to local law. Acceptance of clients, available products, leverage limits, and protections such as negative balance protection differ between licensed entities. Confirm the entity you are onboarding with and review its specific terms before depositing funds."
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# CODEOWNERS — enforces review separation between marketing and compliance.
+# Replace the placeholder usernames below with real GitHub handles or team names.
+
+# Marketing content: hero, account cards, platforms, CTAs, FAQ
+/content/marketing/                @marketing-team
+
+# Compliance content: risk warnings, regulatory disclosures, licenses, legal pages
+/content/compliance/               @compliance-team @legal-team
+/src/app/[locale]/risk-disclosure/ @compliance-team @legal-team
+/src/components/compliance/        @compliance-team @legal-team
+
+# Translation tooling — engineering reviews, but compliance must sign off when compliance outputs change
+/scripts/translate.ts              @engineering-team
+/.github/                          @engineering-team
+
+# Default owner for everything else
+*                                  @engineering-team

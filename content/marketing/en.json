@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "_source_language": true,
+    "_owner": "marketing-team",
+    "_notes": "English is the source of truth. Other locales are derived via scripts/translate.ts."
+  },
+  "nav": {
+    "home": "Home",
+    "accounts": "Accounts",
+    "platforms": "Platforms",
+    "partners": "Partners",
+    "open_account": "Open account",
+    "menu": "Open menu"
+  },
+  "hero": {
+    "eyebrow": "Regulated multi-asset brokerage",
+    "title": "Trade global markets with institutional-grade execution.",
+    "subtitle": "Forex, indices, metals, energies and crypto CFDs on the platforms you already know — with tight spreads, fast fills, and a partner programme that pays.",
+    "cta_primary": "Open live account",
+    "cta_secondary": "Try the demo",
+    "preview_label": "Live preview · sample only",
+    "preview_disclaimer": "Indicative figures. Demo data shown for illustration. Past performance does not guarantee future results.",
+    "stat_spread": "Spread from",
+    "stat_leverage": "Leverage up to",
+    "stat_execution": "Execution"
+  },
+  "trust": {
+    "clients": { "value": "1,200,000+", "label": "Active traders" },
+    "countries": { "value": "150+", "label": "Countries served" },
+    "volume": { "value": "$2.4B", "label": "Daily volume" },
+    "awards": { "value": "30+", "label": "Industry awards" }
+  },
+  "accounts": {
+    "heading": "An account type for how you trade",
+    "subheading": "Three account profiles tuned for different strategies. Switch anytime from the client area.",
+    "popular": "Most popular",
+    "min_deposit_label": "min deposit",
+    "cta": "Open this account",
+    "standard": {
+      "name": "Standard",
+      "tagline": "All-in pricing with no commission. Built for new traders.",
+      "min_deposit": "$10",
+      "features": {
+        "1": "Spreads from 1.0 pips, no commission",
+        "2": "Leverage up to 1:500",
+        "3": "Instant market execution",
+        "4": "Negative balance protection"
+      }
+    },
+    "pro": {
+      "name": "Pro",
+      "tagline": "Raw spreads with a flat commission. Built for active traders.",
+      "min_deposit": "$500",
+      "features": {
+        "1": "Spreads from 0.2 pips, $3.5 per side",
+        "2": "Leverage up to 1:500",
+        "3": "Faster fills and tighter requotes",
+        "4": "Priority customer support"
+      }
+    },
+    "ecn": {
+      "name": "ECN",
+      "tagline": "Direct market access with deep liquidity. Built for scalpers and EAs.",
+      "min_deposit": "$2,500",
+      "features": {
+        "1": "Spreads from 0.0 pips, $2.5 per side",
+        "2": "True ECN execution, no dealing desk",
+        "3": "FIX API and VPS hosting available",
+        "4": "Dedicated relationship manager"
+      }
+    }
+  },
+  "platforms": {
+    "heading": "Trade where you are",
+    "subheading": "The same account works across desktop, web, mobile and API — sync watchlists, alerts, and history.",
+    "desktop": {
+      "name": "Desktop",
+      "description": "MT4 and MT5 for Windows and macOS with our custom toolkit pre-installed."
+    },
+    "web": {
+      "name": "Web terminal",
+      "description": "Full charting and order management in your browser — no install needed."
+    },
+    "mobile": {
+      "name": "Mobile apps",
+      "description": "Native iOS and Android apps with biometric login and price alerts."
+    },
+    "api": {
+      "name": "API access",
+      "description": "FIX 4.4 and REST endpoints for algorithmic and institutional flows."
+    }
+  },
+  "cta": {
+    "heading": "Open an account in minutes",
+    "subheading": "Verification is fast. Funding is instant for most methods. The first deposit unlocks the welcome bonus.",
+    "primary": "Open live account",
+    "secondary": "Talk to sales"
+  },
+  "footer": {
+    "tagline": "Placeholder demo broker. Replace with your own brand and licence details before going live.",
+    "col_products": "Products",
+    "col_company": "Company",
+    "col_legal": "Legal",
+    "about": "About us",
+    "contact": "Contact",
+    "careers": "Careers",
+    "risk_disclosure": "Risk disclosure",
+    "terms": "Terms of business",
+    "privacy": "Privacy policy",
+    "rights": "All rights reserved.",
+    "disclaimer_short": "Trading derivatives carries a high level of risk and is not suitable for all investors."
+  }
+}

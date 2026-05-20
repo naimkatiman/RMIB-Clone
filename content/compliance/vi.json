@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "_owner": "compliance-team",
+    "_review_required": true,
+    "_notes": "Bản dịch mẫu cho demo. KHÔNG sử dụng nội dung tuân thủ tự dịch máy mà chưa có sự xem xét của con người. Bản dài bên dưới hiện vẫn ở tiếng Anh và cần dịch chính thức bởi đội pháp lý/tuân thủ.",
+    "_last_human_reviewed": null,
+    "_reviewed_by": null
+  },
+  "regulatory_bar": {
+    "label": "Cảnh báo rủi ro",
+    "summary": "CFD và các sản phẩm đòn bẩy có mức độ rủi ro mất vốn cao. Vui lòng đọc đầy đủ công bố trước khi giao dịch.",
+    "link_text": "Công bố rủi ro đầy đủ"
+  },
+  "risk_disclosure": {
+    "page_title": "Công bố rủi ro",
+    "meta_description": "Thông tin về các rủi ro liên quan đến giao dịch sản phẩm phái sinh và đòn bẩy trên nền tảng của chúng tôi.",
+    "intro": "Trang này tóm tắt các rủi ro chính khi giao dịch sản phẩm phái sinh và đòn bẩy. Đây không phải danh sách đầy đủ. Vui lòng đọc kỹ thông báo này và tìm tư vấn độc lập nếu bạn chưa chắc các sản phẩm này có phù hợp với mình hay không.",
+    "footer_heading": "Công bố rủi ro",
+    "footer_body": "Giao dịch CFD, forex và các sản phẩm đòn bẩy khác có rủi ro cao và có thể không phù hợp với mọi nhà đầu tư. Thua lỗ có thể vượt quá số tiền ký quỹ. Hãy đảm bảo bạn hiểu rõ rủi ro và tìm tư vấn độc lập khi cần.",
+    "entity_disclosure": "[Cần xem xét] Trang web này do một pháp nhân mẫu vận hành cho mục đích trình diễn. Trước khi đi vào hoạt động, hãy thay thế nội dung này bằng tên pháp lý, số đăng ký, địa chỉ đăng ký và cơ quan quản lý của từng pháp nhân được cấp phép trong nhóm của bạn, kèm theo các khu vực mà mỗi pháp nhân được phép phục vụ.",
+    "sections": {
+      "general": {
+        "heading": "Rủi ro chung",
+        "body": "[Cần dịch chính thức bởi đội pháp lý] Trading financial instruments involves the risk of loss as well as the possibility of profit. Market values can move sharply against you, and you may lose all of your invested capital. You should only trade with money you can afford to lose."
+      },
+      "leverage": {
+        "heading": "Rủi ro đòn bẩy",
+        "body": "[Cần dịch chính thức bởi đội pháp lý] Leveraged products allow you to control a position larger than the amount you deposit. While this can magnify gains, it equally magnifies losses. Small adverse movements in the underlying price can result in losses several times larger than your initial margin, and may trigger automatic close-out of positions."
+      },
+      "market": {
+        "heading": "Rủi ro thị trường và thanh khoản",
+        "body": "[Cần dịch chính thức bởi đội pháp lý] Markets can become illiquid during scheduled news events, around session opens and closes, on holidays, and in periods of unusual volatility. Spreads can widen significantly, execution can be delayed, and stop orders may be filled at materially different prices than requested. Slippage is a normal feature of fast or thin markets."
+      },
+      "suitability": {
+        "heading": "Tính phù hợp",
+        "body": "[Cần dịch chính thức bởi đội pháp lý] Derivative and leveraged products are not suitable for every investor. You should assess your investment objectives, financial situation, level of experience, and risk appetite before opening an account. If anything in this disclosure is unclear, please consult an independent financial adviser."
+      },
+      "regional": {
+        "heading": "Hạn chế theo khu vực",
+        "body": "[Cần dịch chính thức bởi đội pháp lý] Our services are not directed at residents of jurisdictions where the use, offer or solicitation of these products would be contrary to local law. Acceptance of clients, available products, leverage limits, and protections such as negative balance protection differ between licensed entities. Confirm the entity you are onboarding with and review its specific terms before depositing funds."
+      }
+    }
+  }
+}
